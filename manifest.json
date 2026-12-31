@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Anti Double Download",
+  "version": "1.0",
+  "description": "Otomatis membatalkan unduhan duplikat dalam rentang waktu tertentu.",
+  "permissions": ["downloads"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
